@@ -1,0 +1,16 @@
+{
+  "name": "bar-management-system",
+  "version": "1.0.0",
+  "description": "Bar Stock Management System - K. Bichalaha Wine Shop",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
